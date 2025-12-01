@@ -1,0 +1,211 @@
+body{
+    background-color: black;
+}
+*{
+    margin: 0;
+    padding: 0;
+}
+nav {
+    background-color: rgb(16, 129, 69);
+    padding: 15px 30px;
+    color: white;
+    display: flex;
+    align-items: center;
+    position: fixed;
+    z-index: 1000;
+    top: 0;
+    left: 0;
+    flex-wrap: wrap;
+    gap: 15%;
+    width: 100%;
+}
+
+nav h1 {
+    font-size: 28px;
+    margin: 0;
+    color: #ecf0f1;
+}
+
+.pat1 h3 {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+.pat1 h3 a {
+    color: #ecf0f1;
+    text-decoration: none;
+    font-weight: 500;
+    transition: color 0.3s;
+}
+
+.pat1 h3 a:hover {
+    color: #1abc9c;
+}
+
+.pat2 input {
+    padding: 7px 15px;
+    border-radius: 20px;
+    border: none;
+    width: 200px;
+}
+.inputPart2{
+    margin-left: 10px;
+}
+.corp{
+    margin-left: 40px;
+    margin-top: 30px;
+    max-width: 95%;
+    width: auto;
+    background-color: rgb(112, 185, 136);
+}
+
+label{
+    display: block;
+}
+th,td{
+     padding: 10px; 
+     text-align: left;
+     
+}
+#formL form input{
+width: 500px;
+
+}
+input{
+    height: 30px;
+    margin-left: 40px;
+    margin-top: 10px;
+    width: 200px;
+}
+label{
+    margin-left: 40px;
+}
+h1{
+    margin-left: 30px;
+}
+.Voir_moyenne{
+    height: 25px;
+    
+}
+#Enregistrer{
+    display: block;
+    margin-left: 40px;
+    margin-top: 33px;
+    height: 30px;
+    width: 100px;
+    background-color: black;
+    color: white;
+    margin-bottom: 20px;
+}
+#Voir_moyenne{
+    background-color: black;
+    color: white;
+    height: 30px;
+}
+.pop_up_note {
+    display: none;
+    position: fixed;
+    z-index: 1;
+    margin-left: 35%;
+    top: -20px;
+    width: 450px;
+    height: 600px;
+    overflow: auto;
+}
+
+.corp_pop_up_note {
+    background-color: #fefefe;
+    margin: 15% auto;
+    padding: 20px;
+    border: 1px solid #888;
+    width: 80%;
+}
+
+.fermer {
+    color: #aaa;
+    float: right;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.fermer:hover,
+.fermer:focus {
+    color: black;
+    text-decoration: none;
+    cursor: pointer;
+}
+#optionNote,#note{
+    width: 95%;
+    height: 35px;
+    display: block;
+}
+#note,.label{
+    margin-left: -1px;
+}
+.label{
+    margin-top: 10px;
+}
+nnnnbutton{
+    display: block;
+    background-color: black;
+    height: 30px;
+    color: black;
+    margin-bottom: 10px;
+    width: 90px;
+}
+.SortirL,.quiter,.valide{
+    background-color: green;
+    height: 30px;
+    color: white;
+    width: 70px;
+    margin-top: 220px;
+}
+.quiter{
+    margin-left: 57%;
+}
+button[id^="ajout"],button[id^="voirN"],button[id^="Voir_Moyenne"]{
+    background-color: black;
+    color: white;
+}
+.btns{
+    background-color: brown;
+    color: #000;
+}
+.titreA{
+    color: white;
+    margin-left: 190px;
+    margin-top: 200px;
+    font-size: 100px;
+}
+html {
+  scroll-behavior: smooth;
+}
+/*form{
+    display: flex;
+    gap: 35px;
+    flex-wrap: wrap;
+    margin-top: 10px;
+}*/
+.a{
+    color: #000;
+}
+.pNave{
+    height: 100vh;
+    padding-top: 80px;
+}
+.pabout{
+    display: flex;
+    gap: 1px;
+    flex-wrap: wrap;
+}
+.corpAbout p{
+    margin-top: 190px;
+    font-size: 22px;
+    margin-left: -40px;
+}
+.corpAbout h1{
+    margin-top: 100px;
+    margin-left: -40px;
+    margin-bottom: -35px;
+}
+

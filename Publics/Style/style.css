@@ -1,0 +1,173 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins" , sans-serif;
+}
+body{
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #7d2ae8;
+}
+.titreA{
+    color: #fff;
+}
+.conteneur{
+    position: relative;
+    max-width: 850px;
+    width: 100%;
+    background-color: #7d2ae8;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+    perspective: 2800;
+}
+.conteneur .cover{
+    position: absolute;
+    height: 100%;
+    width: 50%;
+    z-index: 98;
+    top: 0;
+    left: 50%;
+    transition: all 1s ease;
+    transform-style: preserve-3d;
+    transform-origin: left;
+    
+}
+.conteneur .cover::before{
+    content: '';
+    position: absolute;
+    height: 100%;
+    width: 100%;
+    background-color: #7d2ae8;
+    opacity: 0.5;
+    z-index: 100;
+}
+.conteneur input[type="checkbox"]:checked + .cover{
+    transform: rotateY(180deg);
+}
+.conteneur .cover img{
+    height: 100%;
+    width: 100%;
+    position: absolute;
+    object-fit: cover;
+    z-index: 12;
+    backface-visibility: hidden;
+}
+.conteneur .form{
+    height: 100%;
+    width: 100%;
+    background-color: #fff;
+    padding: 30px 30px;
+}
+.conteneur .formC{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+.formC .connexion,.formC .inscription{
+    width: calc(100% / 2 - 25px);
+}
+.form .formC .titre{
+    font-size: 24px;
+    font-weight: 500;
+    color: #333;
+    position: relative;
+}
+.form .formC .text{
+    font-size: 14px;
+    font-weight: 500;
+    color: #333;
+}
+.form .formC .text a{
+    text-decoration: none;
+}
+.form .formC .titre::before{
+    position: absolute;
+    content: '';
+    height: 3px;
+    width: 25px;
+    background-color: #f6f5f7;
+    left: 0;
+    bottom: 0;
+}
+.form .formC .input-boxes{
+    margin-top: 30px;
+}
+.form .formC .input-box{
+    display: flex;
+    height: 50px;
+    width: 100%;
+    align-items: center;
+    margin: 10px 0;
+    position: relative;
+}
+.formC .input-box input{
+    height: 100%;
+    width: 100%;
+    outline: none;
+    border: none;
+    padding: 0 30px;
+    font-size: 16px;
+    font-weight: 500;
+    border-bottom: 2px solid rgba(0, 0, 0, 0.2);
+    transition: all 0.3s ease;
+}
+.formC .input-box input:focus{
+    border-color: #dbceeb;
+}
+.formC .input-box i{
+    position: absolute;
+    color: #7d2ae8;
+    font-size: 18px;
+}
+.form .formC .button{
+    color: #fff;
+    margin-top: 40px;
+}
+.form .formC .button input{
+    color: #fff;
+    background-color: #7d2ae8;
+    border-radius: 6px;
+    padding: 0;
+    cursor: pointer;
+    transition: all 0.4s ease;
+}
+.form .formC .button input:hover{
+    background: #5b13b9;
+}
+.form .formC label{
+    color: #5b13b9;
+    cursor: pointer;
+}
+.form .formC label:hover{
+    text-decoration: underline;
+}
+.conteneur #flip{
+    display: none;
+}
+@media (max-width: 870px){
+    .conteneur{
+        width: 95%;
+    }
+}
+@media (max-width: 730px){
+    .conteneur .cover{
+        display: none;
+    }
+    .formC .connexion,.formC .inscription{
+        width: 100%;
+    }
+    .formC .inscription{
+        display: none;
+    }
+    #flip:checked ~ .form .inscription{
+        display: block;
+    }
+    #flip:checked ~ .form .connexion{
+        display: none;
+    }
+    .conteneur{
+        width: 85%;
+    }
+}
